@@ -13,8 +13,8 @@ jobs:
     # This env variable only available in test job not other job
     env:
       MONGODB_CLUSTER_ADDRESS: cluster0.ezzpva1.mongodb.net
-      MONGODB_USERNAME: biswajitapee_db_user
-      MONGODB_PASSWORD: VZt84qd1lgUcOKDr
+      MONGODB_USERNAME: ${{ secrets.MONGODB_USERNAME }}
+      MONGODB_PASSWORD: ${{ secrets.MONGODB_PASSWORD }}
       PORT: 8080
     environment: testing
     runs-on: ubuntu-latest
